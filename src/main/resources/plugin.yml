@@ -1,0 +1,31 @@
+name: LocBarRange
+version: ${project.version}
+main: com.coredex.locbarrange.LocBarRange
+api-version: '1.21'
+author: Coredex
+description: Allows setting the range of one's locator bar in blocks.
+folia-supported: true
+commands:
+  locatorrange:
+    description: Set your locator bar transmit and receive range.
+    usage: /locatorrange <transmit|receive|both> <range>
+    aliases: [locrange, lbr]
+    permission: locbarrange.use
+  locatorrangeadmin:
+    description: Set another player's locator bar range.
+    usage: /locatorrangeadmin <player> <transmit|receive|both> <range>
+    aliases: [locrangeadmin, lbradmin]
+    permission: locbarrange.admin
+permissions:
+  locbarrange.use:
+    description: Allows using the /locatorrange command
+    default: true
+  locbarrange.admin:
+    description: Allows using the /locatorrangeadmin command
+    default: op
+  locbarrange.bypass.max:
+    description: Bypass the maximum range limit
+    default: op
+  locbarrange.bypass.min:
+    description: Bypass the minimum range limit
+    default: false

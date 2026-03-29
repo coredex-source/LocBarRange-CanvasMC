@@ -1,0 +1,67 @@
+# LocBarRange Configuration
+
+# Maximum range allowed (in blocks)
+# Set to -1 for unlimited (default is 60,000,000 which is the vanilla max)
+max-range: 60000000
+
+# Minimum range allowed (in blocks)
+# Set to 0 to allow completely disabling the locator bar
+min-range: 0
+
+# Default transmit range for new players (in blocks)
+# Set to -1 to use vanilla default (60,000,000)
+default-transmit-range: -1
+
+# Default receive range for new players (in blocks)
+# Set to -1 to use vanilla default (60,000,000)
+default-receive-range: -1
+
+# Whether to persist player ranges across server restarts
+persist-ranges: true
+
+# Messages
+messages:
+  range-set: "&aYour locator bar %type% range has been set to &e%range% &ablocks."
+  range-set-other: "&aSet &e%player%&a's locator bar %type% range to &e%range% &ablocks."
+  range-current: "&aYour current locator bar ranges: Transmit: &e%transmit%&a, Receive: &e%receive%"
+  range-current-other: "&e%player%&a's locator bar ranges: Transmit: &e%transmit%&a, Receive: &e%receive%"
+  invalid-range: "&cInvalid range. Must be between %min% and %max% blocks."
+  invalid-type: "&cInvalid type. Use 'transmit', 'receive', or 'both'."
+  player-not-found: "&cPlayer not found."
+  no-permission: "&cYou don't have permission to do that."
+  usage: "&cUsage: %usage%"
+  usage-info: "&7Use &f/%label% help &7for more information."
+  console-only-admin: "&cThis command can only target players. Use /locatorrangeadmin for targeting others."
+  help:
+    - "&6&l--- LocBarRange Help ---"
+    - "&eThe locator bar shows nearby players on your screen."
+    - ""
+    - "&6Commands:"
+    - "&f/%label% &7- Show your current ranges"
+    - "&f/%label% transmit <range> &7- Set how far others can see you"
+    - "&f/%label% receive <range> &7- Set how far you can see others"
+    - "&f/%label% both <range> &7- Set both ranges at once"
+    - "&f/%label% help &7- Show this help message"
+    - ""
+    - "&6Range Types:"
+    - "&eTransmit &7- How far away other players can see YOU on their locator bar"
+    - "&eReceive &7- How far away YOU can see other players on your locator bar"
+    - ""
+    - "&6Examples:"
+    - "&f/%label% both 1000 &7- Set both to 1000 blocks"
+    - "&f/%label% transmit 0 &7- Hide yourself from others"
+    - "&f/%label% receive 500 &7- Only see players within 500 blocks"
+  admin-help:
+    - "&6&l--- LocBarRange Admin Help ---"
+    - "&eManage locator bar ranges for other players."
+    - ""
+    - "&6Commands:"
+    - "&f/%label% <player> &7- Show a player's current ranges"
+    - "&f/%label% <player> transmit <range> &7- Set their transmit range"
+    - "&f/%label% <player> receive <range> &7- Set their receive range"
+    - "&f/%label% <player> both <range> &7- Set both ranges"
+    - "&f/%label% help &7- Show this help message"
+    - ""
+    - "&6Examples:"
+    - "&f/%label% Steve both 1000 &7- Set Steve's ranges to 1000"
+    - "&f/%label% Steve transmit 0 &7- Hide Steve from locator bars"
