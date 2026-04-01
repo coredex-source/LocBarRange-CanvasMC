@@ -4,7 +4,7 @@ main: com.coredex.locbarrange.LocBarRange
 api-version: '1.21'
 author: Coredex
 description: Allows setting the range of one's locator bar in blocks.
-folia-supported: true
+canvas-supported: true
 commands:
   locatorrange:
     description: Set your locator bar transmit and receive range.
